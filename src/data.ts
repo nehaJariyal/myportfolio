@@ -23,7 +23,7 @@ export const marqueeSkills = [
 export const profileFields = [
   { key: 'name', value: 'Neha Kumari' },
   { key: 'role', value: 'Software Developer' },
-  { key: 'company', value: 'Antier Solutions' },
+  { key: 'company', value: 'Antier Solutions — Mohali, India' },
   { key: 'location', value: 'Himachal Pradesh, India' },
   { key: 'experience', value: '2+ years' },
   { key: 'focus', value: 'Backend · Microservices' },
@@ -116,6 +116,12 @@ export const education = [
     degree: 'PG Diploma — Multilingual Computer Application',
     school: 'CDAC',
     period: '2021 — 2022',
+    status: 'Completed',
+  },
+  {
+    degree: 'MERN Stack Training',
+    school: 'ASB',
+    period: '6 Months',
     status: 'Completed',
   },
 ];
